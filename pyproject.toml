@@ -1,0 +1,25 @@
+[build-system]
+requires = ["setuptools>=64"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "dfirkit"
+version = "0.1.0"
+description = "forensic triage utilities for DFIR work: authlog analysis, persistence scanning, evtx triage, timeline merging"
+readme = "README.md"
+requires-python = ">=3.9"
+license = {text = "MIT"}
+authors = [{name = "Tanmay Patil"}]
+keywords = ["dfir", "forensics", "ir", "blue-team", "evtx", "authlog"]
+classifiers = [
+    "Intended Audience :: Information Technology",
+    "Topic :: Security",
+    "Programming Language :: Python :: 3",
+]
+
+[project.optional-dependencies]
+evtx = ["evtx"]
+dev = ["pytest", "evtx"]
+
+[project.scripts]
+dfirkit = "dfirkit.cli:main"
