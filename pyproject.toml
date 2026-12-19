@@ -7,7 +7,7 @@ name = "dfirkit"
 version = "0.1.0"
 description = "forensic triage utilities for DFIR work: authlog analysis, persistence scanning, evtx triage, timeline merging"
 readme = "README.md"
-requires-python = ">=3.9"
+requires-python = ">=3.10"
 license = {text = "MIT"}
 authors = [{name = "Tanmay Patil"}]
 keywords = ["dfir", "forensics", "ir", "blue-team", "evtx", "authlog"]
