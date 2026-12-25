@@ -15,7 +15,7 @@ def _text(el, path):
 
 def _data_map(el):
     out = {}
-    for d in el.iter(f"{NS}Data") + el.iter(f"{NS}EventData"):
+    for d in el.iter(f"{NS}Data"):
         name = d.get("Name")
         if name:
             out[name] = d.text
